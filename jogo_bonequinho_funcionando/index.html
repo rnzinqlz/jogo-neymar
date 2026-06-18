@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jogo 2D - Aventura do Bonequinho</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="game-wrapper">
+    <h1>Aventura do Bonequinho</h1>
+
+    <div class="hud">
+      <div>Pontos: <span id="score">0</span></div>
+      <div>Vidas: <span id="hearts">❤️❤️❤️</span></div>
+      <div>Fase: <span id="level">1</span></div>
+    </div>
+    
+    <canvas id="gameCanvas" width="1000" height="520"></canvas>
+
+    <div class="controls">
+      <p>
+        Controles:
+        <b>A</b> ou <b>←</b> esquerda |
+        <b>D</b> ou <b>→</b> direita |
+        <b>W</b> ou <b>Espaço</b> pular |
+        <b>S</b> rolar
+      </p>
+    </div>
+
+    <div id="screen" class="screen hidden">
+      <h2 id="screenTitle"></h2>
+      <p id="screenText"></p>
+      <button id="restartBtn">Reiniciar jogo</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
